@@ -1,0 +1,23 @@
+
+package com.java;
+import java.util.*;
+
+public class fib {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the number of terms ");
+		int n=sc.nextInt();
+		int a=0;
+		int b=1;
+		int c;
+		System.out.print("Fibinocci series : "+a);
+		for(int i=0;i<n;i++) {
+			c=a+b;
+			System.out.print(" "+c);
+			a=b;
+			b=c;
+		}
+		
+	}
+
+}
